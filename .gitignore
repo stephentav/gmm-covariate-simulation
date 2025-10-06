@@ -4,3 +4,9 @@
 .httr-oauth
 .DS_Store
 .quarto
+*.Rproj
+*.RData
+data/raw/*.csv
+flexmirt/output/*.txt
+SimulatedData/
+*.log
